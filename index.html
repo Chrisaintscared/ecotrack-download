@@ -1,24 +1,160 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Download EcoTrack AI</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download EcoTrack AI</title>
+    <!-- Using a modern font like Inter or Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; background-color: #0E1511; color: white; padding: 50px; }
-        .container { max-width: 500px; margin: auto; background: #16211B; padding: 40px; border-radius: 20px; }
-        h1 { color: #4ADE80; }
-        p { color: #9AA8A0; }
-        .btn { display: inline-block; background-color: #14532D; color: white; padding: 15px 30px; text-decoration: none; border-radius: 10px; font-size: 18px; font-weight: bold; margin-top: 20px; }
-        .btn:hover { background-color: #4ADE80; color: #0E1511; }
+        :root {
+            --bg: #0E1511;
+            --surface: #16211B;
+            --green: #4ADE80;
+            --green-dark: #14532D;
+            --text: #F6F8F6;
+            --muted: #9AA8A0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: var(--surface);
+            border-radius: 24px;
+            padding: 48px 32px;
+            max-width: 420px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* --- THE LOGO --- */
+        .logo-container {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 24px auto;
+            background-color: rgba(74, 222, 128, 0.1);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid rgba(74, 222, 128, 0.2);
+            overflow: hidden;
+        }
+
+        .logo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- TEXT --- */
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+
+        .tagline {
+            color: var(--green);
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        /* --- BUTTON --- */
+        .btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--green-dark);
+            color: white;
+            padding: 16px 32px;
+            text-decoration: none;
+            border-radius: 14px;
+            font-size: 16px;
+            font-weight: 700;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .btn:hover {
+            background-color: var(--green);
+            color: var(--bg);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(74, 222, 128, 0.3);
+        }
+
+        /* Download Icon */
+        .btn svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        .footer-note {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 24px;
+            margin-bottom: 0;
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>EcoTrack AI</h1>
-        <p>Scan. Sort. Earn.</p>
-        <p>Download the official EcoTrack app to start recycling and earning points.</p>
-        <a href="app-arm64-v8a-release.apk" class="btn">Download APK</a>
-        <p style="font-size: 12px; margin-top: 20px;">Note: You may need to enable "Install from Unknown Sources" in your phone settings.</p>
+
+    <div class="card">
+        <!-- The Logo (Updated to logo.png) -->
+        <div class="logo-container">
+            <img src="logo.png" alt="EcoTrack Logo">
+        </div>
+
+        <h1>EcoTrack</h1>
+        <div class="tagline">Scan. Sort. Earn.</div>
+        
+        <p>
+            Download the official EcoTrack AI app to start scanning your waste, getting AI-powered recycling tips, and earning points for a cleaner community.
+        </p>
+
+        <a href="app-arm64-v8a-release.apk" class="btn">
+            <!-- SVG Download Icon -->
+            <svg viewBox="0 0 24 24">
+                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+            </svg>
+            Download APK
+        </a>
+
+        <p class="footer-note">
+            Note: You may need to enable "Install from Unknown Sources" in your phone settings to install the app.
+        </p>
     </div>
+
 </body>
 </html>
