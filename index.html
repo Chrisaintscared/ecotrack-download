@@ -66,6 +66,23 @@ h1 span{color:var(--accent);text-shadow:0 0 28px rgba(74,222,128,.5)}
 .chips span{padding:5px 12px;border-radius:999px;border:1px solid rgba(74,222,128,.2)}
 .note{margin-top:24px;font-size:.8rem;line-height:1.55;color:var(--muted);opacity:.9}
 
+
+/* Release details */
+.release{width:100%;max-width:540px;margin-top:26px;padding:20px;border:1px solid rgba(74,222,128,.14);border-radius:20px;background:rgba(14,21,17,.48);text-align:left}
+.release h2{font-size:1rem;font-weight:700;margin-bottom:16px}
+.release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.release-item{min-width:0}
+.release-item span{display:block;color:var(--muted);font-size:.72rem;margin-bottom:5px}
+.release-item strong{display:block;font-size:.9rem;overflow-wrap:anywhere}
+.install{width:100%;max-width:760px;display:flex;flex-direction:column;gap:22px}
+.install-panel{padding:26px;border:1px solid rgba(74,222,128,.14);border-radius:24px;background:rgba(22,33,27,.7)}
+.install-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;counter-reset:install}
+.install-step{padding:18px;border-radius:16px;background:rgba(14,21,17,.65);border:1px solid rgba(74,222,128,.1)}
+.install-step strong{display:block;margin-bottom:7px;color:var(--text);font-size:.95rem}
+.install-step p{color:var(--muted);font-size:.88rem;line-height:1.6}
+.install-note{color:var(--muted);font-size:.82rem;line-height:1.6;margin-top:16px}
+@media(max-width:420px){.release-grid{grid-template-columns:1fr 1fr}.release{padding:17px}}
+
 /* How it works */
 .how{width:100%;display:flex;flex-direction:column;gap:32px}
 .how-head{text-align:center}
@@ -116,9 +133,49 @@ h2{font-size:clamp(1.6rem,6vw,2.25rem);font-weight:800;letter-spacing:-.02em}
       Download APK
     </a>
 
-    <div class="chips"><span>Android</span><span>arm64-v8a</span><span>Free</span></div>
-    <p class="note">Note: You may need to enable 'Install from Unknown Sources' in your phone settings.</p>
+    <div class="chips"><span>Android</span><span>ARM64-v8a</span><span>Free</span><span>54.95 MB</span></div>
+    <p class="note">For Android devices running Android 7.0 or later. Your phone may ask you to allow installation from this source.</p>
+    <section class="release" aria-labelledby="release-title">
+      <h2 id="release-title">Release information</h2>
+      <div class="release-grid">
+        <div class="release-item"><span>Version</span><strong>1.0.16</strong></div>
+        <div class="release-item"><span>Minimum Android</span><strong>Android 7.0 (API 24)</strong></div>
+        <div class="release-item"><span>Target Android</span><strong>Android 16 (API 36)</strong></div>
+        <div class="release-item"><span>Architecture</span><strong>ARM64-v8a</strong></div>
+        <div class="release-item"><span>APK size</span><strong>54.95 MB</strong></div>
+        <div class="release-item"><span>Package ID</span><strong>com.example.ecotrack_app</strong></div>
+      </div>
+    </section>
   </main>
+
+
+  <section class="install" aria-labelledby="install-title">
+    <div class="how-head">
+      <p class="eyebrow">Installation guide</p>
+      <h2 id="install-title">Get started on Android</h2>
+    </div>
+    <div class="install-panel">
+      <div class="install-list">
+        <article class="install-step">
+          <strong>1. Download the APK</strong>
+          <p>Tap the Download APK button and wait for the file to finish downloading.</p>
+        </article>
+        <article class="install-step">
+          <strong>2. Open the downloaded file</strong>
+          <p>Find the APK in your Downloads folder or tap it from your browser's download notification.</p>
+        </article>
+        <article class="install-step">
+          <strong>3. Allow installation if prompted</strong>
+          <p>If Android asks, allow your browser or file manager to install apps from this source.</p>
+        </article>
+        <article class="install-step">
+          <strong>4. Install and open EcoTrack AI</strong>
+          <p>Follow the Android installation prompt, then open the app.</p>
+        </article>
+      </div>
+      <p class="install-note">Only install APK files from sources you trust. Android menu names may differ depending on your device.</p>
+    </div>
+  </section>
 
   <section class="how">
     <div class="how-head">
@@ -152,7 +209,7 @@ h2{font-size:clamp(1.6rem,6vw,2.25rem);font-weight:800;letter-spacing:-.02em}
     </div>
   </section>
 
-  <footer class="foot">EcoTrack AI · Scan. Sort. Earn.</footer>
+  <footer class="foot">EcoTrack AI · Scan. Sort. Earn. · Official Android download</footer>
 </div>
 </body>
 </html>
